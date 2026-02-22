@@ -2,19 +2,19 @@
 * **History**
 > * Tree structure
 > * File listing for each save (git commit)
-## >  **Stretch Goal**
+> ## **Stretch Goal**
 > > * File Diff
 * **Save**
 > * State
 > * File
 > * Folder
-## >  **Stretch Goal**
+> ## **Stretch Goal**
 > > * Meta Info (Still in concept phase)
 * **Load**
 > * State
 > * File
 > * Folder
-## > **Stretch  Goal**
+> ## **Stretch  Goal**
 > > * Back up current work space version if not stored
 > > * Recover backup version
 # Alpha 2.0.0    Peer 
