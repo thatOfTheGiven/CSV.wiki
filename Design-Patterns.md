@@ -36,7 +36,7 @@
 # Flags
 > * "-" or null
 > > Current un-save state
-> * <name>(:<name>:...)(@<channel>)
+> * '<name>(:<name>:...)(@<channel>)'
 > > Unique Named of the workspace within a channel
 > > > ":" is use to split up sub section name
 > > > > Only need to supply enough of the name to produce a unique path Example Hello and hello, all you need to provide the first char
