@@ -1,4 +1,4 @@
-``# "Words"
+# "Words"
 > * Workspace
 > > Space to save/load/track/make changes monitored and maintain by the VCS
 > * Local
@@ -10,7 +10,7 @@
 > * Subscription
 > > Current channel the workspace is a member of
 > * Subscribers
-> > Workspaces that have membership to a channel
+> > Workspace that have membership to a channel
 > * Manager
 > > Maintains and manage a channel
 > * Peer
@@ -53,7 +53,28 @@
 > > Current subscription
 > * -p --peer
 > > Peer selection
-
+# Symbol
+> * (No symbol)
+> > Workplace's File/Folder matches subscription
+> * \*
+> > Workplace's File/Folder is pointing to local change
+> * \^
+> > Workplace's file/folder is switch to historical or peer version
+# Color
+> Black/White
+> > Current version of subscription, no differences compared to peers and local workspace
+> Blue
+> > Changes for file/folder in peer workspace, and whose base is latest subscription
+> grey
+> > Changes for file/folder in peer workspace, and whose base is **NOT** latest subscription
+> Green
+> > Change in local workspace and whose base is latest subscription
+> Yellow
+> > Change in local workspace and whose base is latest **NOT** subscription
+> Orange
+> > Change in local workspace, in peers, and whose base is latest subscription
+> Red
+> > Change in local workspace, in peers, and whose base is **NOT** latest subscription
 
 
 
