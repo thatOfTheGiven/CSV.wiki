@@ -61,19 +61,19 @@
 > * \^
 > > Workplace's file/folder is switch to historical or peer version
 # Color
-> Black/White
+> * Black/White
 > > Current version of subscription, no differences compared to peers and local workspace
-> Blue
+> * Blue
 > > Changes for file/folder in peer workspace, and whose base is latest subscription
-> grey
+> * grey
 > > Changes for file/folder in peer workspace, and whose base is **NOT** latest subscription
-> Green
+> * Green
 > > Change in local workspace and whose base is latest subscription
-> Yellow
+> * Yellow
 > > Change in local workspace and whose base is latest **NOT** subscription
-> Orange
+> * Orange
 > > Change in local workspace, in peers, and whose base is latest subscription
-> Red
+> * Red
 > > Change in local workspace, in peers, and whose base is **NOT** latest subscription
 
 
